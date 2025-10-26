@@ -1,0 +1,38 @@
+{% extends "main/base.html" %}
+{% load static %}
+{% block title %}Team — AASR Technologies{% endblock %}
+
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h1 class="fw-bold">Our Team</h1>
+      <p class="text-muted mb-0">The people behind AASR Technologies.</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-10 col-sm-6 col-lg-4">
+        <div class="team-card p-3 p-sm-4 text-center h-100">
+          <img class="team-photo mb-3" src="{% static 'img/founder.jpg' %}"
+               onerror="this.onerror=null;this.src='{% static 'img/person-placeholder.svg' %}';"
+               alt="Founder"/>
+          <h3 class="h5 mb-1">Founder</h3>
+          <div class="text-muted small">Founder</div>
+        </div>
+      </div>
+      <div class="col-10 col-sm-6 col-lg-4">
+        <div class="team-card p-3 p-sm-4 text-center h-100">
+          <img class="team-photo mb-3" src="{% static 'img/ceo.jpg' %}"
+               onerror="this.onerror=null;this.src='{% static 'img/person-placeholder.svg' %}';"
+               alt="CEO"/>
+          <h3 class="h5 mb-1">Chief Executive Officer</h3>
+          <div class="text-muted small">CEO</div>
+        </div>
+      </div>
+
+      {# Add more team members here as needed #}
+    </div>
+  </div>
+</section>
+{% endblock %}
+

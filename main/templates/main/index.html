@@ -1,0 +1,42 @@
+{% extends "main/base.html" %}
+{% load static %}
+
+{% block title %}AASR Technologies — Software Solutions{% endblock %}
+
+{% block body_class %}has-hero{% endblock %}
+
+{% block content %}
+<section class="hero full-bleed overflow-hidden position-relative">
+  <div class="container hero-pad">
+    <div class="row align-items-center min-vh-75">
+      <div class="col-lg-6 text-white">
+        <h1 class="display-5 fw-bold mb-3">{{ site_settings.hero_title|default:'Welcome to AASR\nTechnologies'|linebreaksbr }}</h1>
+        <p class="opacity-90 mb-4" style="max-width:620px">{{ site_settings.hero_subtitle|default:"We are a leading software development company specializing in innovative solutions for businesses of all sizes. Our expertise in Python, Django, and modern web technologies helps transform your ideas into reality." }}</p>
+        {% with s=site_settings %}
+        <div class="cta-group d-flex flex-wrap gap-2">
+          <a class="btn btn-white btn-shine px-4" href="{{ s.cta1_url|default:'/services/' }}">{{ s.cta1_label|default:'Our Services' }}</a>
+          <a class="btn btn-ghost-light btn-shine px-4" href="{{ s.cta2_url|default:'/portfolio/' }}">{{ s.cta2_label|default:'View Portfolio' }}</a>
+          <a class="btn btn-ghost-light btn-shine px-4" href="{{ s.cta3_url|default:'/contact/' }}">{{ s.cta3_label|default:'Get in Touch' }}</a>
+        </div>
+        {% endwith %}
+      </div>
+      <div class="col-lg-5 offset-lg-1 text-white text-center mt-5 mt-lg-0">
+        <div class="orb mx-auto mb-4 d-flex align-items-center justify-content-center">
+          <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="28" cy="28" r="26" stroke="white" stroke-opacity="0.85" stroke-width="4"/>
+            <path d="M28 14l3.2 7.8 8.4.6-6.4 5.2 2 8.1-7.2-4.3-7.2 4.3 2-8.1-6.4-5.2 8.4-.6L28 14z" fill="white" fill-opacity="0.95"/>
+          </svg>
+        </div>
+        <h2 class="h4 fw-semibold">Innovation in Every Line of Code</h2>
+        <div class="text-white-50 small">Transforming ideas into digital reality</div>
+      </div>
+    </div>
+  </div>
+  <div class="particles"></div>
+  <div class="vignette"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-gradient"></div>
+  <div class="hero-gradient-2"></div>
+  <div class="hero-gradient-3"></div>
+</section>
+{% endblock %}
